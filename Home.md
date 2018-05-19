@@ -3,8 +3,6 @@
 Library to interface a Wize radio module
 
 [![version](https://img.shields.io/badge/version-0.0.1-brightgreen.svg)](CHANGELOG.md)
-[![travis](https://travis-ci.org/Allwize/allwize.svg?branch=master)](https://travis-ci.org/Allwize/allwize)
-[![codacy](https://img.shields.io/codacy/grade/xxx/master.svg)](https://www.codacy.com/app/Allwize/allwize/dashboard)
 [![license](https://img.shields.io/github/license/Allwize/allwize.svg)](LICENSE)
 
 Compatible radios:
