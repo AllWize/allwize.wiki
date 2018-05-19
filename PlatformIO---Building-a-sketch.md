@@ -12,7 +12,7 @@ lib_deps =
 
 In this case we are defining a build environment (you can define more than one target in the same file) for a `esp12e` board, which is a generic Espressif ESP8266 with 4Mb module. We are also saying we will be using the Arduino framework and that we will be using a couple of 3rd party libraries (EspSoftwareSerial and AsyncMqttClient).
 
-If nothing else is defined, PlatformIO expects a certain project folder structure: a `src` folder with the code file and a `lib` folder for custom libraries. Note that if you are using a 3rd party library that's already in the PlatformIO library manager you just have to refer it in the `lib_deps` option like in the file above.
+If nothing else is defined, PlatformIO expects a certain project folder structure: a `src` folder with the code files and a `lib` folder for custom libraries. Note that if you are using a 3rd party library that's already in the PlatformIO library manager you just have to refer it in the `lib_deps` option like in the file above.
 
 So a basic project structure could be:
 
@@ -31,7 +31,7 @@ To build the project you just have to go to the project root folder (where the `
 platformio run -e esp8266
 ```
 
-If there is only one environment, or you want to build them all, or yu have defined a default environment with the env_default setting, you can just:
+If there is only one environment, or you want to build them all, or you have defined a default environment with the `env_default` setting, you can just:
 
 ```
 platformio run
@@ -53,7 +53,7 @@ pio run -t upload
 
 Done!
 
-Now, if you are using serial output for debugging purposes PlatformIO uses minicom.py to access your serial port:
+Now, if you are using serial output for debugging purposes PlatformIO uses minicom.py under the hood to access your serial port:
 
 ```
 pio device monitor -b 115200
