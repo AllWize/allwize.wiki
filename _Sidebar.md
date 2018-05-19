@@ -3,7 +3,7 @@
 
 ### Development environment
 * Using [PlatformIO](PlatformIO)
-    * [PlatformIO Core](PlatformIO Core)
+    * [PlatformIO Core](PlatformIO_Core)
     * IDE integrations
 * Using Arduino IDE
 
