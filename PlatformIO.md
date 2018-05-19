@@ -5,3 +5,5 @@ PlatformIO is independent from the platform in which it is running. In fact, the
 People at PlatformIO has done hard work in organizing and managing hundreds of libraries that can be included into your project. Also lots of examples allow you to start developing quickly. 
 
 PlatformIO initially was developed with Command line philosophy. But it has been successfully used with other IDE’s like Eclipse or Visual Studio. They have recently released a version with built in IDE based on Atom text editor.
+
+Great thing about PlatformIO is that it **takes care of board and library dependencies** for you, so once you have you project ready you can share it or publish it (like in this repo) and anyone would be able to build and flash it with a single command line.
