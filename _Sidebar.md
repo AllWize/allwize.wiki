@@ -3,9 +3,13 @@
 
 ### Development environment
 * Using [PlatformIO](PlatformIO)
-    * [PlatformIO Core](PlatformIO_Core)
+    * Install [PlatformIO Core](PlatformIO_Core)
     * IDE integrations
+    * Building a sketch
 * Using Arduino IDE
+    * Board dependencies
+    * Library dependencies
+    * Building a sketch
 
 ### General
 * Initialization
