@@ -2,7 +2,7 @@
 [Change log](https://github.com/Allwize/allwize/blob/master/CHANGELOG.md)
 
 ### Development environment
-* Using PlatformIO
+* Using [PlatformIO](PlatformIO)
     * PlatformIO Core
     * IDE integrations
 * Using Arduino IDE
