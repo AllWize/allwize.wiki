@@ -3,7 +3,7 @@
 
 ### Development environment
 * Using [PlatformIO](PlatformIO)
-    * Install [PlatformIO Core](PlatformIO_Core)
+    * Install [PlatformIO Core](PlatformIO-Core)
     * IDE integrations
     * Building a sketch
 * Using Arduino IDE
