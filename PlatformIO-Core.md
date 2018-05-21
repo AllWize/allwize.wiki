@@ -19,6 +19,10 @@ The basic requirement across the different platform is having Python 2.7 in the 
 
 > Install "udev rules file `99-platformio-udev.rules` (an instruction is located in the file).
 
+### MacOS
+
+> Please check that you have correctly installed USB driver from board manufacturer.
+
 ### Windows
 
 > Please remember to select "**Add python.exe to Path**" on the "Customize" stage when installing Python 2.7 in your system. Otherwise Python Package Manager pip command will not be available.
