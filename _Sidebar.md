@@ -13,10 +13,10 @@
 
 ### General
 * [Initialization](Initialization)
-* Resetting the radio module
-* Basic configuration
-* Sending messages
+* [Basic configuration](Basic configuration)
 * Receiving messages
+* Sending messages
+* Resetting the radio module
 * Encryption
 * Monochannel gateway
 
