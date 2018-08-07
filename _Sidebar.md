@@ -13,7 +13,7 @@
 
 ### General
 * [Initialization](Initialization)
-* [Basic configuration](Basic configuration)
+* [Basic configuration](Basic-configuration)
 * Receiving messages
 * Sending messages
 * Resetting the radio module
