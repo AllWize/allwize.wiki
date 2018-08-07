@@ -12,7 +12,7 @@
     * Building a sketch
 
 ### General
-* Initialization
+* [Initialization](Initialization)
 * Resetting the radio module
 * Basic configuration
 * Sending messages
