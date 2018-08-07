@@ -14,7 +14,7 @@
 ### General
 * [Initialization](Initialization)
 * [Basic configuration](Basic-configuration)
-* Receiving messages
+* [Receiving messages](Receiving-messages)
 * Sending messages
 * Resetting the radio module
 * Encryption
