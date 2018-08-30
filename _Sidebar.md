@@ -19,5 +19,6 @@
 * Resetting the radio module
 * Encryption
 * Monochannel gateway
+* Low power
 
 ### API documentation
