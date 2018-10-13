@@ -76,7 +76,7 @@
 
 ### Methane, Butane, Hydrogen... sensor (MQ2)
 
-![MQ2](http://wiki.seeedstudio.com/Grove-Gas_Sensor-MQ2/)
+![MQ2](https://raw.githubusercontent.com/SeeedDocument/Grove-Gas_Sensor-MQ2/master/img/Twig-Gas_Sensor.bmp)
 
 |Type|Resource|
 |---|---|
@@ -85,7 +85,7 @@
 
 ### Natural gas sensor (MQ5)
 
-![MQ5](http://wiki.seeedstudio.com/Grove-Gas_Sensor-MQ5/)
+![MQ5](https://raw.githubusercontent.com/SeeedDocument/Grove-Gas_Sensor-MQ5/master/img/Twig-Gas_Sensor.bmp)
 
 |Type|Resource|
 |---|---|
