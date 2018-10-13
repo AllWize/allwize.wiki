@@ -221,19 +221,25 @@
 
 ### 3-Axis Compass
 
+<img src="https://statics3.seeedstudio.com/seeed/img/2016-11/GsPzr5xrvqzue5sH4ZomS1DE.jpg" width="350">
+
 |Type|Resource|
 |---|---|
-|Wiki page||
-|Library||
-|Library repository||
+|Type|I2C|
+|Wiki page|http://wiki.seeedstudio.com/Grove-3-Axis_Digital_Accelerometer-16g/|
+|Library|"Accelerometer ADXL345" version 1.0.0 by SeeedStudio|
+|Library repository|https://github.com/Seeed-Studio/Accelerometer_ADXL345|
+|Datasheet|https://github.com/SeeedDocument/Grove_3_Axis_Digital_Accelerometer_Plus_Minus_16g/raw/master/res/ADXL345_datasheet.pdf|
 
 ### Microphone
 
+<img src="https://statics3.seeedstudio.com/seeed/img/2017-02/fhpNt4QmMYZRtWvB40LIiMrw.jpg" width="350">
+
 |Type|Resource|
 |---|---|
-|Wiki page||
-|Library||
-|Library repository||
+|Type|Analog|
+|Wiki page|http://wiki.seeedstudio.com/Grove-Sound_Sensor/|
+|Datasheet|https://github.com/SeeedDocument/Grove_Sound_Sensor/raw/master/res/LM386.pdf|
 
 ### 3 Axis Accelerometer
 
