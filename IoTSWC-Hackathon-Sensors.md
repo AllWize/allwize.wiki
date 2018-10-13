@@ -229,7 +229,7 @@
 |Wiki page|http://wiki.seeedstudio.com/Grove-IR_Distance_Interrupter_v1.2/|
 |Datasheet|https://github.com/SeeedDocument/Grove-IR_Distance_Interrupter_v1.2/raw/master/res/ITR9909_datasheet.pdf|
 
-### Grove Collision Sensor
+### Collision Sensor
 
 |Type|Resource|
 |---|---|
@@ -237,7 +237,7 @@
 |Library||
 |Library repository||
 
-### Grove TOF Distance Sensor
+### TOF Distance Sensor
 
 |Type|Resource|
 |---|---|
@@ -245,7 +245,7 @@
 |Library||
 |Library repository||
 
-### Grove 3-Axis Compass
+### 3-Axis Compass
 
 |Type|Resource|
 |---|---|
@@ -269,7 +269,7 @@
 |Library||
 |Library repository||
 
-### Grove Round Force Sensor
+### Round Force Sensor
 
 |Type|Resource|
 |---|---|
@@ -277,7 +277,7 @@
 |Library||
 |Library repository||
 
-### Grove Vibration Sensor
+### Vibration Sensor
 
 |Type|Resource|
 |---|---|
@@ -285,7 +285,7 @@
 |Library||
 |Library repository||
 
-### Grove Piezo Vibration Sensor
+### Piezo Vibration Sensor
 
 |Type|Resource|
 |---|---|
@@ -321,7 +321,7 @@
 |Library||
 |Library repository||
 
-### Grove NFC
+### NFC
 
 |Type|Resource|
 |---|---|
@@ -329,7 +329,7 @@
 |Library||
 |Library repository||
 
-### Grove Potentiometer
+### Potentiometer
 
 |Type|Resource|
 |---|---|
@@ -337,7 +337,7 @@
 |Library||
 |Library repository||
 
-### Grove Encoder
+### Encoder
 
 |Type|Resource|
 |---|---|
@@ -345,7 +345,7 @@
 |Library||
 |Library repository||
 
-### Grove Slide Potentiometer
+### Slide Potentiometer
 
 |Type|Resource|
 |---|---|
@@ -353,7 +353,7 @@
 |Library||
 |Library repository||
 
-### Grove OLED Display
+### OLED Display
 
 |Type|Resource|
 |---|---|
@@ -361,7 +361,7 @@
 |Library||
 |Library repository||
 
-### Grove Speech Recognizer
+### Speech Recognizer
 
 |Type|Resource|
 |---|---|
@@ -371,7 +371,7 @@
 
 ## Actuators 
 
-### Grove Fan
+### Fan
 
 |Type|Resource|
 |---|---|
@@ -407,7 +407,7 @@
 
 ## Other
 
-### Grove I2C Hub
+### I2C Hub
 
 |Type|Resource|
 |---|---|
@@ -416,16 +416,7 @@
 |Library||
 |Library repository||
 
-### Grove RTC
-
-|Type|Resource|
-|---|---|
-|Type|I2C|
-|Wiki page||
-|Library||
-|Library repository||
-
-### Grove 1-Wire Thermocouple Amp
+### 1-Wire Thermocouple Amp
 
 |Type|Resource|
 |---|---|
@@ -433,7 +424,7 @@
 |Library||
 |Library repository||
 
-### Grove Infrared Emitter
+### Infrared Emitter
 
 |Type|Resource|
 |---|---|
@@ -441,7 +432,7 @@
 |Library||
 |Library repository||
 
-### Grove Infrared Receiver
+### Infrared Receiver
 
 |Type|Resource|
 |---|---|
