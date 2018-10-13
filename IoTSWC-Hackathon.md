@@ -54,8 +54,8 @@ You will need to check and configure several things:
 
 * Your node and your gateway must be on the same channel
 * You gateway must be connected to the AllWize WiFi network
-* You must publish to the MQTT broker at 192.168.2.2 (port 1883, no credentials)
-* Topic format must be ‘team/<team_number>/<measurement>’, for instance: ‘team/4/temperature’. 
+* You must publish to the MQTT broker at `192.168.2.2` (port 1883, no credentials)
+* Topic format must be `team/<team_number>/<measurement>`, for instance: `team/4/temperature`. 
 * Payload must be a number
-* Data will be stored on the “hackathon” database in InfluxDB under the measurement you specified and tagged with your team number
+* Data will be stored on the `hackathon` database in InfluxDB under the measurement you specified and tagged with your team number
 
