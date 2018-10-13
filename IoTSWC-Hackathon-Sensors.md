@@ -19,7 +19,6 @@
     * [Ultrasonic sensor (HC-SR04)](#ultrasonic-sensor-hc-sr04)
     * [Magnetic Switch](#magnetic-switch)
     * [Collision Sensor](#collision-sensor)
-    * [3-Axis Compass](#3-axis-compass)
     * [Microphone](#microphone)
     * [3 Axis Accelerometer](#3-axis-accelerometer)
     * [Piezo Vibration Sensor](#piezo-vibration-sensor)
@@ -219,7 +218,7 @@
 |Wiki page|http://wiki.seeedstudio.com/Grove-Collision_Sensor|
 |Datasheet|https://raw.githubusercontent.com/SeeedDocument/Grove-Collision_Sensor/master/res/DataSheet-MVS0608_02-v2_1.pdf|
 
-### 3-Axis Compass
+### 3 Axis Accelerometer
 
 <img src="https://statics3.seeedstudio.com/seeed/img/2016-11/GsPzr5xrvqzue5sH4ZomS1DE.jpg" width="350">
 
@@ -241,21 +240,15 @@
 |Wiki page|http://wiki.seeedstudio.com/Grove-Sound_Sensor/|
 |Datasheet|https://github.com/SeeedDocument/Grove_Sound_Sensor/raw/master/res/LM386.pdf|
 
-### 3 Axis Accelerometer
-
-|Type|Resource|
-|---|---|
-|Wiki page||
-|Library||
-|Library repository||
-
 ### Piezo Vibration Sensor
 
+<img src="https://statics3.seeedstudio.com/seeed/file/2018-07/bazaar861702_img_0024a.jpg" width="350">
+
 |Type|Resource|
 |---|---|
-|Wiki page||
-|Library||
-|Library repository||
+|Type|Digital|
+|Wiki page|http://wiki.seeedstudio.com/Grove-Piezo_Vibration_Sensor/|
+|Datasheet|https://raw.githubusercontent.com/SeeedDocument/Grove-Piezo_Vibration_Sensor/master/res/Piezo_Vibration_Sensor.pdf|
 
 ## Power
 
