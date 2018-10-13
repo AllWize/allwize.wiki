@@ -1,5 +1,11 @@
 # IoTSWC18 Hackathon
 
+## AllWize Library
+
+You can install the AllWize library from the Arduino IDE Library Manager (Sketch/Include library/Manage Libraries) searching for “AllWize” in the search box.
+
+![Library Manager](images/arduino_install_library.png)
+
 ## AllWize Code Examples
 
 ![AllWize examples](images/arduino_examples.png)
