@@ -2,11 +2,10 @@
 
 * [Environment sensors](#environment-sensors)
     * [Temperature, humity and pressure (BME280)](#temperature-humity-and-pressure-bme280)
-    * [UV sensor (GUVA-S12D)](#uv-sensor-guva-s12d)
     * [CO and NO2 gas sensor (MiCS-6814)](#co-and-no2-gas-sensor-mics-6814)
-    * [CO sensor (MQ9)](#co-sensor-mq9)
-    * [Natural gas sensor (MQ5)](#natural-gas-sensor-mq5)
     * [Methane, Butane, Hydrogen... sensor (MQ2)](#methane-butane-hydrogen-sensor-mq2)
+    * [Natural gas sensor (MQ5)](#natural-gas-sensor-mq5)
+    * [CO sensor (MQ9)](#co-sensor-mq9)
     * [Grove MH-Z16 (CO2)](#grove-mh-z16-co2)
     * [Oxygen sensor](#oxygen-sensor)
     * [HCHO sensor](#hcho-sensor)
@@ -64,14 +63,6 @@
 |Library|"Grove - Barometer Sensor BME280" version 1.0.2 by SeeedStudio|
 |Library repository|https://github.com/Seeed-Studio/Grove_BME280|
 
-### UV sensor (GUVA-S12D)
-
-|Type|Resource|
-|---|---|
-|Wiki page||
-|Library||
-|Library repository||
-
 ### CO and NO2 gas sensor (MiCS-6814)
 
 ![MiCS-6814](https://camo.githubusercontent.com/d93939ed1b3c99fad8b89c5dc7be04945e8a5701/68747470733a2f2f73746174696373332e736565656473747564696f2e636f6d2f696d616765732f70726f647563742f313031303230303838253230312e6a7067)
@@ -83,30 +74,32 @@
 |Library|"Grove - Multichannel Gas Sensor" version 1.0.0 by SeeedStudio|
 |Library repository|https://github.com/Seeed-Studio/Mutichannel_Gas_Sensor|
 
-### CO sensor (MQ9)
+### Methane, Butane, Hydrogen... sensor (MQ2)
+
+![MQ2](http://wiki.seeedstudio.com/Grove-Gas_Sensor-MQ2/)
 
 |Type|Resource|
 |---|---|
-|Wiki page||
-|Library||
-|Library repository||
+|Type|Analog|
+|Wiki page|http://wiki.seeedstudio.com/Grove-Gas_Sensor-MQ2/|
 
 ### Natural gas sensor (MQ5)
 
-|Type|Resource|
-|---|---|
-|Wiki page||
-|Library||
-|Library repository||
-
-### Methane, Butane, Hydrogen... sensor (MQ2)
+![MQ5](http://wiki.seeedstudio.com/Grove-Gas_Sensor-MQ5/)
 
 |Type|Resource|
 |---|---|
-|Type||
-|Wiki page||
-|Library||
-|Library repository||
+|Type|Analog|
+|Wiki page|http://wiki.seeedstudio.com/Grove-Gas_Sensor-MQ5/|
+
+### CO sensor (MQ9)
+
+![MQ9](https://raw.githubusercontent.com/SeeedDocument/Grove-Gas_Sensor-MQ9/master/img/Grove_MQ3_Gas_Sensor.jpg)
+
+|Type|Resource|
+|---|---|
+|Type|Analog|
+|Wiki page|http://wiki.seeedstudio.com/Grove-Gas_Sensor-MQ9/|
 
 ### Grove MH-Z16 (CO2)
 
