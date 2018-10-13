@@ -2,7 +2,11 @@
 
 ## AllWize Code Examples
 
+![AllWize examples](images/arduino_examples.png)
+
 ## Build & Flash your code
+
+![Build & flash](images/arduino_build_flash.png)
 
 ## Configure the wize channel and id number
 
@@ -26,10 +30,10 @@ The `WIZE_CHANNEL` and `WIZE_NODE_ID` should be the number of our team. Unless y
 
 ## WiFi
 
-We have a WiFi network with NO INTERNET ACCESS to connect our gateways and the mini-cloud where we will be storing and graphing the data. The credentials to access this network are:
+We have a WiFi network with **NO INTERNET ACCESS** to connect our gateways and the mini-cloud where we will be storing and graphing the data. The credentials to access this network are:
 
-SSID: AllWize
-PASS: IoTSWC18
+* SSID: AllWize
+* PASS: IoTSWC18
 
 ## Local Cloud
 
@@ -39,8 +43,8 @@ Each team has access to your own Grafana dashboard to add widgets with the data 
 
 http://192.168.2.2:3000
 
-User: team# (where ‘#’ is your team number)
-Password: AllWize
+* User: team# (where ‘#’ is your team number)
+* Password: AllWize
 
 ## Using your own gateway
 
@@ -50,8 +54,8 @@ You will need to check and configure several things:
 
 * Your node and your gateway must be on the same channel
 * You gateway must be connected to the AllWize WiFi network
-* You must publish to the MQTT broker at 192.168.2.2 (port 1883, no credentials)
-* Topic format must be ‘team/<team_number>/<measurement>’, for instance: ‘team/4/temperature’. 
+* You must publish to the MQTT broker at `192.168.2.2` (port 1883, no credentials)
+* Topic format must be `team/<team_number>/<measurement>`, for instance: `team/4/temperature`. 
 * Payload must be a number
-* Data will be stored on the “hackathon” database in InfluxDB under the measurement you specified and tagged with your team number
+* Data will be stored on the `hackathon` database in InfluxDB under the measurement you specified and tagged with your team number
 
