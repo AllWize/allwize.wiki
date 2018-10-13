@@ -112,8 +112,6 @@
 |Library||
 |Library repository||
 
-## Agriculture
-
 ### Water sensor
 
 |Type|Resource|
@@ -220,43 +218,15 @@
 |Library||
 |Library repository||
 
-### Hall-effect sensor
-
-|Type|Resource|
-|---|---|
-|Wiki page||
-|Library||
-|Library repository||
-
-## Actuators 
-
-### Grove Fan
-
-|Type|Resource|
-|---|---|
-|Wiki page||
-|Library||
-|Library repository||
-
-### Latching Relay
-
-|Type|Resource|
-|---|---|
-|Type|Digital|
-|Wiki page||
-|Library||
-|Library repository||
-
-### Relay
-
-|Type|Resource|
-|---|---|
-|Type|Digital|
-|Wiki page||
-|Library||
-|Library repository||
-
 ### Grove Piezo Vibration Sensor
+
+|Type|Resource|
+|---|---|
+|Wiki page||
+|Library||
+|Library repository||
+
+### Hall-effect sensor
 
 |Type|Resource|
 |---|---|
@@ -332,6 +302,42 @@
 |Library||
 |Library repository||
 
+## Actuators 
+
+### Grove Fan
+
+|Type|Resource|
+|---|---|
+|Wiki page||
+|Library||
+|Library repository||
+
+### Latching Relay
+
+|Type|Resource|
+|---|---|
+|Type|Digital|
+|Wiki page||
+|Library||
+|Library repository||
+
+### Relay
+
+|Type|Resource|
+|---|---|
+|Type|Digital|
+|Wiki page||
+|Library||
+|Library repository||
+
+### Glove Electromagnet
+
+|Type|Resource|
+|---|---|
+|Wiki page||
+|Library||
+|Library repository||
+
 ## Other
 
 ### Grove I2C Hub
@@ -369,14 +375,6 @@
 |Library repository||
 
 ### Grove Infrared Receiver
-
-|Type|Resource|
-|---|---|
-|Wiki page||
-|Library||
-|Library repository||
-
-### Glove Electromagnet
 
 |Type|Resource|
 |---|---|
