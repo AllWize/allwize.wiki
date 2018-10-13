@@ -45,7 +45,7 @@ We have a WiFi network with **NO INTERNET ACCESS** to connect our gateways and t
 
 The local cloud is a Raspberry Pi running 4 pieces of Open Source Software: **Mosquitto** (an MQTT broker), **Node-RED** (a visual flow manager), **InfluxDB** (a time-series database) and **Grafana** (a visualization tool).
 
-Each team has access to your own Grafana dashboard to add widgets with the data from your sensor. You will first have to connect to the local WiFi (credentials above) and then point your browser to:
+You will have access to your team dashboard in Grafana to add widgets with the data from your sensors. You will first have to connect to the local WiFi (credentials above) and then point your browser to:
 
 http://192.168.2.2:3000
 
