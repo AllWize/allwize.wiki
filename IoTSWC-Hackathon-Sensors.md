@@ -53,6 +53,32 @@
 |Library||
 |Library repository||
 
+### Methane, Butane, Hydrogen... sensor (MQ2)
+
+|Type|Resource|
+|---|---|
+|Type||
+|Wiki page||
+|Library||
+|Library repository||
+
+### Oxygen sensor
+
+|Type|Resource|
+|---|---|
+|Type||
+|Wiki page||
+|Library||
+|Library repository||
+
+### HCHO sensor
+
+|Type|Resource|
+|---|---|
+|Wiki page||
+|Library||
+|Library repository||
+
 ### Dust sensor (PPD42NS)
 
 |Type|Resource|
@@ -72,7 +98,7 @@
 |Library||
 |Library repository||
 
-## Grove Moisture Sensor
+### Grove Moisture Sensor
 
 |Type|Resource|
 |---|---|
@@ -80,7 +106,7 @@
 |Library||
 |Library repository||
 
-## Presence
+## Presence / Movement
 
 ### Infrared presence sensor (PIR)
 
@@ -114,6 +140,30 @@
 |Library||
 |Library repository||
 
+### Microphone
+
+|Type|Resource|
+|---|---|
+|Wiki page||
+|Library||
+|Library repository||
+
+### 3 Axis Accelerometer
+
+|Type|Resource|
+|---|---|
+|Wiki page||
+|Library||
+|Library repository||
+
+### Hall-effect sensor
+
+|Type|Resource|
+|---|---|
+|Wiki page||
+|Library||
+|Library repository||
+
 ## Actuators 
 
 ### Grove Fan
@@ -136,13 +186,13 @@
 ### Relay
 
 |Type|Resource|
+|---|---|
 |Type|Digital|
-|---|---|
 |Wiki page||
 |Library||
 |Library repository||
 
-## Grove I2C Hub
+### Grove Piezo Vibration Sensor
 
 |Type|Resource|
 |---|---|
@@ -150,7 +200,27 @@
 |Library||
 |Library repository||
 
-## Grove Microphone
+## Other
+
+### Grove I2C Hub
+
+|Type|Resource|
+|---|---|
+|Type|I2C|
+|Wiki page||
+|Library||
+|Library repository||
+
+### Grove RTC
+
+|Type|Resource|
+|---|---|
+|Type|I2C|
+|Wiki page||
+|Library||
+|Library repository||
+
+### Grove Infrared Emitter
 
 |Type|Resource|
 |---|---|
@@ -158,7 +228,7 @@
 |Library||
 |Library repository||
 
-## Grove Piezo Vibration Sensor
+### Grove Infrared Receiver
 
 |Type|Resource|
 |---|---|
@@ -166,71 +236,12 @@
 |Library||
 |Library repository||
 
-## Grove RTC
 
-|Type|Resource|
-|---|---|
-|Wiki page||
-|Library||
-|Library repository||
 
-## Grove MQ2 (Methane, Butane, Hydrogen...)
 
-|Type|Resource|
-|---|---|
-|Wiki page||
-|Library||
-|Library repository||
 
-## Grove Oxygen (O2)
 
-|Type|Resource|
-|---|---|
-|Wiki page||
-|Library||
-|Library repository||
-
-## Grove Infrared Emitter
-
-|Type|Resource|
-|---|---|
-|Wiki page||
-|Library||
-|Library repository||
-
-## Grove Infrared Receiver
-
-|Type|Resource|
-|---|---|
-|Wiki page||
-|Library||
-|Library repository||
-
-## Grove HCHO
-
-|Type|Resource|
-|---|---|
-|Wiki page||
-|Library||
-|Library repository||
-
-## Grove 3 Axis Accelerometer
-
-|Type|Resource|
-|---|---|
-|Wiki page||
-|Library||
-|Library repository||
-
-## Grove Electricity Sensor
-
-|Type|Resource|
-|---|---|
-|Wiki page||
-|Library||
-|Library repository||
-
-## Grove Hall Sensor
+### Electricity sensor (CT)
 
 |Type|Resource|
 |---|---|
