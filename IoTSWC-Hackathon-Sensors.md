@@ -15,6 +15,7 @@
     * [Water sensor](#water-sensor)
     * [Moisture Sensor](#moisture-sensor)
 * [Presence / Movement](#presence--movement)
+    * [GPS](#gps)
     * [Infrared presence sensor (PIR)](#infrared-presence-sensor-pir)
     * [Ultrasonic sensor (HC-SR04)](#ultrasonic-sensor-hc-sr04)
     * [Magnetic Switch](#magnetic-switch)
@@ -168,6 +169,15 @@
 |Library repository||
 
 ## Presence / Movement
+
+### GPS
+
+|Type|Resource|
+|---|---|
+|Type|UART|
+|Wiki page||
+|Library||
+|Library repository||
 
 ### Infrared presence sensor (PIR)
 
