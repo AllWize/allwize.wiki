@@ -1,7 +1,6 @@
 ## Index
 
 * [Environment sensors](#environment-sensors)
-    * [Temperature & Humidity sensor (SHT31)](#temperature-&-humidity-sensor-sht31)
     * [Temperature, humity and pressure (BME280)](#temperature-humity-and-pressure-bme280)
     * [UV sensor (GUVA-S12D)](#uv-sensor-guva-s12d)
     * [CO and NO2 gas sensor (MiCS-6814)](#co-and-no2-gas-sensor-mics-6814)
@@ -54,23 +53,16 @@
 
 ## Environment sensors
 
-### Temperature & Humidity sensor (SHT31)
-
-|Type|Resource|
-|---|---|
-|Type|I2C|
-|Wiki page||
-|Library||
-|Library repository||
-
 ### Temperature, humity and pressure (BME280)
 
+![BME280](https://statics3.seeedstudio.com/seeed/img/2016-06/R425Ianm2Rr93qmJQFUEwGx7.jpg)
+
 |Type|Resource|
 |---|---|
 |Type|I2C|
-|Wiki page||
-|Library||
-|Library repository||
+|Wiki page|http://wiki.seeedstudio.com/Grove-Barometer_Sensor-BME280/|
+|Library|"Grove - Barometer Sensor BME280" version 1.0.2 by SeeedStudio|
+|Library repository|https://github.com/Seeed-Studio/Grove_BME280|
 
 ### UV sensor (GUVA-S12D)
 
