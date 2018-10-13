@@ -1,3 +1,7 @@
+## Index
+
+* [#Environment-sensors](Environment sensors)
+
 ## Environment sensors
 
 ### Temperature & Humidity sensor (SHT31)
