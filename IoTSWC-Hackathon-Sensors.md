@@ -1,14 +1,43 @@
-## CO and NO2 gas sensor (MiCS-6814)
+## Environment sensors
+
+### Temperature & Humidity sensor (SHT31)
+
+|Type|Resource|
+|---|---|
+|Type|I2C|
+|Wiki page||
+|Library||
+|Library repository||
+
+### Temperature, humity and pressure (BME280)
+
+|Type|Resource|
+|---|---|
+|Type|I2C|
+|Wiki page||
+|Library||
+|Library repository||
+
+### UV sensor (GUVA-S12D)
+
+|Type|Resource|
+|---|---|
+|Wiki page||
+|Library||
+|Library repository||
+
+### CO and NO2 gas sensor (MiCS-6814)
 
 ![MiCS-6814](https://camo.githubusercontent.com/d93939ed1b3c99fad8b89c5dc7be04945e8a5701/68747470733a2f2f73746174696373332e736565656473747564696f2e636f6d2f696d616765732f70726f647563742f313031303230303838253230312e6a7067)
 
 |Type|Resource|
 |---|---|
+|Type|I2C|
 |Wiki page|http://wiki.seeedstudio.com/Grove-Multichannel_Gas_Sensor/|
 |Library|"Grove - Multichannel Gas Sensor" version 1.0.0 by SeeedStudio|
 |Library repository|https://github.com/Seeed-Studio/Mutichannel_Gas_Sensor|
 
-## Grove PPD42NS (dust)
+### CO sensor (MQ9)
 
 |Type|Resource|
 |---|---|
@@ -16,7 +45,7 @@
 |Library||
 |Library repository||
 
-## Grove SHT31 (temp & hum)
+### Natural gas sensor (MQ5)
 
 |Type|Resource|
 |---|---|
@@ -24,47 +53,18 @@
 |Library||
 |Library repository||
 
-## Grove BME280 (temp & hum & pres)
+### Dust sensor (PPD42NS)
 
 |Type|Resource|
 |---|---|
+|Type||
 |Wiki page||
 |Library||
 |Library repository||
 
-## Grove PIR
+## Agriculture
 
-|Type|Resource|
-|---|---|
-|Wiki page||
-|Library||
-|Library repository||
-
-## Grove Water Sensor
-
-|Type|Resource|
-|---|---|
-|Wiki page||
-|Library||
-|Library repository||
-
-## Grove GUVA-S12D (UV)
-
-|Type|Resource|
-|---|---|
-|Wiki page||
-|Library||
-|Library repository||
-
-## Grove MQ9 (CO)
-
-|Type|Resource|
-|---|---|
-|Wiki page||
-|Library||
-|Library repository||
-
-## Grove MQ5 (Gas Natural)
+### Water sensor
 
 |Type|Resource|
 |---|---|
@@ -80,7 +80,9 @@
 |Library||
 |Library repository||
 
-## Grove Ultrasonic
+## Presence
+
+### Infrared presence sensor (PIR)
 
 |Type|Resource|
 |---|---|
@@ -88,7 +90,7 @@
 |Library||
 |Library repository||
 
-## Grove Magnetic Switch
+### Ultrasonic sensor (HC-SR04)
 
 |Type|Resource|
 |---|---|
@@ -96,7 +98,7 @@
 |Library||
 |Library repository||
 
-## Grove Push Button
+### Magnetic Switch
 
 |Type|Resource|
 |---|---|
@@ -104,7 +106,7 @@
 |Library||
 |Library repository||
 
-## Grove Fan
+### Push Button
 
 |Type|Resource|
 |---|---|
@@ -112,7 +114,9 @@
 |Library||
 |Library repository||
 
-## Grove Latching Relay
+## Actuators 
+
+### Grove Fan
 
 |Type|Resource|
 |---|---|
@@ -120,9 +124,19 @@
 |Library||
 |Library repository||
 
-## Grove Relay
+### Latching Relay
 
 |Type|Resource|
+|---|---|
+|Type|Digital|
+|Wiki page||
+|Library||
+|Library repository||
+
+### Relay
+
+|Type|Resource|
+|Type|Digital|
 |---|---|
 |Wiki page||
 |Library||
