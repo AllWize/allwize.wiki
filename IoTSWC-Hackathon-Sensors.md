@@ -154,22 +154,25 @@
 |---|---|
 |Type|Analog|
 |Wiki page|http://wiki.seeedstudio.com/Grove-Infrared_Temperature_Sensor|
+|Datasheet|https://raw.githubusercontent.com/SeeedDocument/Grove-Infrared_Temperature_Sensor/master/res/OTP-538Udatasheet.zip|
 
 ### Water sensor
 
+![Water sensor](https://raw.githubusercontent.com/SeeedDocument/Grove-Water_Sensor/master/img/Grove-Water_Sensor_1.png)
+
 |Type|Resource|
 |---|---|
-|Wiki page||
-|Library||
-|Library repository||
+|Type|Digital|
+|Wiki page|http://wiki.seeedstudio.com/Grove-Water_Sensor/|
 
 ### Moisture Sensor
 
+![Moisture sensor](https://statics3.seeedstudio.com/seeed/file/2018-07/bazaar881132_3.jpg)
+
 |Type|Resource|
 |---|---|
-|Wiki page||
-|Library||
-|Library repository||
+|Type|Analog|
+|Wiki page|http://wiki.seeedstudio.com/Grove-Moisture_Sensor/|
 
 ## Presence / Movement
 
