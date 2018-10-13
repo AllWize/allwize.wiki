@@ -15,7 +15,7 @@
     * [Water sensor](#water-sensor)
     * [Moisture Sensor](#moisture-sensor)
 * [Presence / Movement](#presence--movement)
-    * [GPS](#gps)
+    * [GPS (L80-39)](#gps-l80-39)
     * [Infrared presence sensor (PIR)](#infrared-presence-sensor-pir)
     * [Ultrasonic sensor (HC-SR04)](#ultrasonic-sensor-hc-sr04)
     * [Magnetic Switch](#magnetic-switch)
@@ -176,14 +176,17 @@
 
 ## Presence / Movement
 
-### GPS
+### GPS (L80-39)
+
+![GPS](https://wiki.52pi.com/images/4/4f/Gps4.jpg) 
 
 |Type|Resource|
 |---|---|
 |Type|Digital(UART)|
-|Wiki page||
-|Library||
-|Library repository||
+|Wiki page|https://wiki.52pi.com/index.php/USB-Port-GPS_Module_SKU:EZ-0048|
+|Library|"Adafruit GPS Library" version 1.0.3 by Adafruit|
+|Library repository|https://github.com/adafruit/Adafruit_GPS|
+|Datasheet|https://wiki.52pi.com/index.php?title=File:Quectel_L80-R_GPS_Specification_V1.0.pdf|
 
 ### Infrared presence sensor (PIR)
 
