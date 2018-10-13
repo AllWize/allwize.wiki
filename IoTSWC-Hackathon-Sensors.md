@@ -10,10 +10,10 @@
     * [Oxygen sensor](#oxygen-sensor)
     * [HCHO sensor](#hcho-sensor)
     * [Dust sensor (PPD42NS)](#dust-sensor-ppd42ns)
-    * [Grove Flame Sensor](#grove-flame-sensor)
-    * [Grove Infrared Temperature Sensor](#grove-infrared-temperature-sensor)
+    * [Flame Sensor](#flame-sensor)
+    * [Infrared Temperature Sensor](#infrared-temperature-sensor)
     * [Water sensor](#water-sensor)
-    * [Grove Moisture Sensor](#grove-moisture-sensor)
+    * [Moisture Sensor](#moisture-sensor)
 * [Presence / Movement](#presence--movement)
     * [Infrared presence sensor (PIR)](#infrared-presence-sensor-pir)
     * [Ultrasonic sensor (HC-SR04)](#ultrasonic-sensor-hc-sr04)
@@ -135,7 +135,7 @@
 |Library||
 |Library repository||
 
-### Grove Flame Sensor
+### Flame Sensor
 
 |Type|Resource|
 |---|---|
@@ -143,7 +143,7 @@
 |Library||
 |Library repository||
 
-### Grove Infrared Temperature Sensor
+### Infrared Temperature Sensor
 
 |Type|Resource|
 |---|---|
@@ -159,7 +159,7 @@
 |Library||
 |Library repository||
 
-### Grove Moisture Sensor
+### Moisture Sensor
 
 |Type|Resource|
 |---|---|
