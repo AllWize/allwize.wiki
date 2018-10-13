@@ -62,6 +62,7 @@
 |Wiki page|http://wiki.seeedstudio.com/Grove-Barometer_Sensor-BME280/|
 |Library|"Grove - Barometer Sensor BME280" version 1.0.2 by SeeedStudio|
 |Library repository|https://github.com/Seeed-Studio/Grove_BME280|
+|Datasheet|https://raw.githubusercontent.com/SeeedDocument/Grove-Barometer_Sensor-BME280/master/res/Grove-Barometer_Sensor-BME280-.pdf|
 
 ### CO and NO2 gas sensor (MiCS-6814)
 
@@ -73,6 +74,7 @@
 |Wiki page|http://wiki.seeedstudio.com/Grove-Multichannel_Gas_Sensor/|
 |Library|"Grove - Multichannel Gas Sensor" version 1.0.0 by SeeedStudio|
 |Library repository|https://github.com/Seeed-Studio/Mutichannel_Gas_Sensor|
+|Datasheet|https://raw.githubusercontent.com/SeeedDocument/Grove-Multichannel_Gas_Sensor/master/res/MiCS-6814_Datasheet.pdf|
 
 ### Methane, Butane, Hydrogen... sensor (MQ2)
 
@@ -82,6 +84,7 @@
 |---|---|
 |Type|Analog|
 |Wiki page|http://wiki.seeedstudio.com/Grove-Gas_Sensor-MQ2/|
+|Datasheet|https://raw.githubusercontent.com/SeeedDocument/Grove-Gas_Sensor-MQ2/master/res/MQ-2.pdf|
 
 ### Natural gas sensor (MQ5)
 
@@ -91,6 +94,7 @@
 |---|---|
 |Type|Analog|
 |Wiki page|http://wiki.seeedstudio.com/Grove-Gas_Sensor-MQ5/|
+|Datasheet|https://raw.githubusercontent.com/SeeedDocument/Grove-Gas_Sensor-MQ5/master/res/MQ-5.pdf|
 
 ### CO sensor (MQ9)
 
@@ -100,31 +104,27 @@
 |---|---|
 |Type|Analog|
 |Wiki page|http://wiki.seeedstudio.com/Grove-Gas_Sensor-MQ9/|
+|Datasheet|https://raw.githubusercontent.com/SeeedDocument/Grove-Gas_Sensor-MQ9/master/res/MQ-9.pdf|
 
 ### Grove MH-Z16 (CO2)
 
-|Type|Resource|
-|---|---|
-|Wiki page||
-|Library||
-|Library repository||
-
-### Oxygen sensor
+![MH-Z16](https://sandboxelectronics.com/wp-content/uploads/2015/09/SEN-000030_non-scale_3-399x399.jpg)
 
 |Type|Resource|
 |---|---|
-|Type||
-|Wiki page||
-|Library||
-|Library repository||
+|Type|I2C/UART|
+|Library repository|https://github.com/SandboxElectronics/NDIR|
+|Datasheet|https://sandboxelectronics.com/wp-content/uploads/2018/08/Z16DS.pdf|
 
 ### HCHO sensor
 
+![HCHO](https://statics3.seeedstudio.com/images/product/grove%20HCHO.jpg)
+
 |Type|Resource|
 |---|---|
-|Wiki page||
-|Library||
-|Library repository||
+|Type|Analog|
+|Wiki page|http://wiki.seeedstudio.com/Grove-HCHO_Sensor/|
+|Datasheet|https://raw.githubusercontent.com/SeeedDocument/Grove-HCHO_Sensor/master/res/Wsp2110-1-.pdf|
 
 ### Dust sensor (PPD42NS)
 
