@@ -113,7 +113,7 @@
 
 |Type|Resource|
 |---|---|
-|Type|I2C/UART|
+|Type|I2C/Digital(UART)|
 |Library repository|https://github.com/SandboxElectronics/NDIR|
 |Datasheet|https://sandboxelectronics.com/wp-content/uploads/2018/08/Z16DS.pdf|
 
@@ -129,28 +129,31 @@
 
 ### Dust sensor (PPD42NS)
 
+![PPD42NS](https://github.com/SeeedDocument/Grove_Dust_Sensor/raw/master/img/Dust1.JPG)
+
 |Type|Resource|
 |---|---|
-|Type||
-|Wiki page||
-|Library||
-|Library repository||
+|Type|Digital(PWM)|
+|Wiki page|http://wiki.seeedstudio.com/Grove-Dust_Sensor/|
+|Datasheet|https://github.com/SeeedDocument/Grove_Dust_Sensor/raw/master/resource/Grove_-_Dust_sensor.pdf|
 
 ### Flame Sensor
 
+![Flash sensor](https://statics3.seeedstudio.com/images/product/Flame%20Sensor.jpg)
+
 |Type|Resource|
 |---|---|
-|Wiki page||
-|Library||
-|Library repository||
+|Type|Digital|
+|Wiki page|http://wiki.seeedstudio.com/Grove-Flame_Sensor/|
 
 ### Infrared Temperature Sensor
 
+![Infrared temperature sensor](https://github.com/SeeedDocument/Grove-Infrared_Temperature_Sensor/raw/master/img/main.jpg)
+
 |Type|Resource|
 |---|---|
-|Wiki page||
-|Library||
-|Library repository||
+|Type|Analog|
+|Wiki page|http://wiki.seeedstudio.com/Grove-Infrared_Temperature_Sensor|
 
 ### Water sensor
 
@@ -174,7 +177,7 @@
 
 |Type|Resource|
 |---|---|
-|Type|UART|
+|Type|Digital(UART)|
 |Wiki page||
 |Library||
 |Library repository||
