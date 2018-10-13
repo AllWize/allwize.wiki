@@ -19,37 +19,37 @@
     * [Infrared presence sensor (PIR)](#infrared-presence-sensor-pir)
     * [Ultrasonic sensor (HC-SR04)](#ultrasonic-sensor-hc-sr04)
     * [Magnetic Switch](#magnetic-switch)
-    * [Grove Distance Interrupter](#grove-distance-interrupter)
-    * [Grove Collision Sensor](#grove-collision-sensor)
-    * [Grove TOF Distance Sensor](#grove-tof-distance-sensor)
-    * [Grove 3-Axis Compass](#grove-3-axis-compass)
+    * [Distance Interrupter](#distance-interrupter)
+    * [Collision Sensor](#collision-sensor)
+    * [TOF Distance Sensor](#tof-distance-sensor)
+    * [3-Axis Compass](#3-axis-compass)
     * [Microphone](#microphone)
     * [3 Axis Accelerometer](#3-axis-accelerometer)
-    * [Grove Round Force Sensor](#grove-round-force-sensor)
-    * [Grove Vibration Sensor](#grove-vibration-sensor)
-    * [Grove Piezo Vibration Sensor](#grove-piezo-vibration-sensor)
+    * [Round Force Sensor](#round-force-sensor)
+    * [Vibration Sensor](#vibration-sensor)
+    * [Piezo Vibration Sensor](#piezo-vibration-sensor)
     * [Hall-effect sensor](#hall-effect-sensor)
 * [Power](#power)
     * [Electricity sensor (CT)](#electricity-sensor-ct)
 * [Human interface](#human-interface)
     * [Push Button](#push-button)
-    * [Grove NFC](#grove-nfc)
-    * [Grove Potentiometer](#grove-potentiometer)
-    * [Grove Encoder](#grove-encoder)
-    * [Grove Slide Potentiometer](#grove-slide-potentiometer)
-    * [Grove OLED Display](#grove-oled-display)
-    * [Grove Speech Recognizer](#grove-speech-recognizer)
+    * [NFC](#nfc)
+    * [Potentiometer](#potentiometer)
+    * [Encoder](#encoder)
+    * [Slide Potentiometer](#slide-potentiometer)
+    * [OLED Display](#oled-display)
+    * [Speech Recognizer](#speech-recognizer)
 * [Actuators](#actuators)
-    * [Grove Fan](#grove-fan)
+    * [Fan](#fan)
     * [Latching Relay](#latching-relay)
     * [Relay](#relay)
-    * [Glove Electromagnet](#glove-electromagnet)
+    * [Electromagnet](#electromagnet)
 * [Other](#other)
-    * [Grove I2C Hub](#grove-i2c-hub)
-    * [Grove RTC](#grove-rtc)
-    * [Grove 1-Wire Thermocouple Amp](#grove-1-wire-thermocouple-amp)
-    * [Grove Infrared Emitter](#grove-infrared-emitter)
-    * [Grove Infrared Receiver](#grove-infrared-receiver)
+    * [I2C Hub](#i2c-hub)
+    * [RTC](#rtc)
+    * [1-Wire Thermocouple Amp](#1-wire-thermocouple-amp)
+    * [Infrared Emitter](#infrared-emitter)
+    * [Infrared Receiver](#infrared-receiver)
 
 ## Environment sensors
 
@@ -190,35 +190,44 @@
 
 ### Infrared presence sensor (PIR)
 
+![PIR](https://statics3.seeedstudio.com/seeed/file/2018-07/bazaar881121_3.jpg)
+
 |Type|Resource|
 |---|---|
-|Wiki page||
-|Library||
-|Library repository||
+|Type|Digital|
+|Wiki page|http://wiki.seeedstudio.com/Grove-PIR_Motion_Sensor/|
+|Datasheet|https://github.com/SeeedDocument/Grove_PIR_Motion_Sensor/raw/master/resources/Twig_-_BISS0001.pdf|
 
 ### Ultrasonic sensor (HC-SR04)
 
+![Ultrasonic](https://statics3.seeedstudio.com/seeed/file/2018-07/bazaar881115_4.jpg)
+
 |Type|Resource|
 |---|---|
-|Wiki page||
-|Library||
-|Library repository||
+|Type|Digital|
+|Wiki page|http://wiki.seeedstudio.com/Grove-Ultrasonic_Ranger|
+|Library|"Grove Ultrasonic Ranger" version 1.0.1 by SeeedStudio|
+|Library repository|https://github.com/Seeed-Studio/Grove_Ultrasonic_Ranger/|
 
 ### Magnetic Switch
 
-|Type|Resource|
-|---|---|
-|Wiki page||
-|Library||
-|Library repository||
-
-### Grove Distance Interrupter
+![Magnetic switch](https://statics3.seeedstudio.com/seeed/file/2018-01/bazaar676592_img_5740aa.jpg)
 
 |Type|Resource|
 |---|---|
-|Wiki page||
-|Library||
-|Library repository||
+|Type|Digital|
+|Wiki page|http://wiki.seeedstudio.com/Grove-Magnetic_Switch/|
+|Datasheet|https://raw.githubusercontent.com/SeeedDocument/Grove-Magnetic_Switch/master/res/CT10.pdf|
+
+### Distance Interrupter
+
+![Distance Interrupter](https://statics3.seeedstudio.com/seeed/file/2018-06/bazaar849657_img_0008a.jpg)
+
+|Type|Resource|
+|---|---|
+|Type|Digital|
+|Wiki page|http://wiki.seeedstudio.com/Grove-IR_Distance_Interrupter_v1.2/|
+|Datasheet|https://github.com/SeeedDocument/Grove-IR_Distance_Interrupter_v1.2/raw/master/res/ITR9909_datasheet.pdf|
 
 ### Grove Collision Sensor
 
