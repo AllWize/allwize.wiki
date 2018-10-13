@@ -6,7 +6,7 @@
     * [Methane, Butane, Hydrogen... sensor (MQ2)](#methane-butane-hydrogen-sensor-mq2)
     * [Natural gas sensor (MQ5)](#natural-gas-sensor-mq5)
     * [CO sensor (MQ9)](#co-sensor-mq9)
-    * [Grove MH-Z16 (CO2)](#grove-mh-z16-co2)
+    * [CO2 sensor (MH-Z16)](#co2-sensor-mh-z16)
     * [Oxygen sensor](#oxygen-sensor)
     * [HCHO sensor](#hcho-sensor)
     * [Dust sensor (PPD42NS)](#dust-sensor-ppd42ns)
@@ -106,7 +106,7 @@
 |Wiki page|http://wiki.seeedstudio.com/Grove-Gas_Sensor-MQ9/|
 |Datasheet|https://raw.githubusercontent.com/SeeedDocument/Grove-Gas_Sensor-MQ9/master/res/MQ-9.pdf|
 
-### Grove MH-Z16 (CO2)
+### CO2 sensor (MH-Z16)
 
 ![MH-Z16](https://sandboxelectronics.com/wp-content/uploads/2015/09/SEN-000030_non-scale_3-399x399.jpg)
 
