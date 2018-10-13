@@ -2,7 +2,11 @@
 
 ## AllWize Code Examples
 
+![AllWize examples](images/arduino_examples.png)
+
 ## Build & Flash your code
+
+![Build & flash](images/arduino_build_flash.png)
 
 ## Configure the wize channel and id number
 
