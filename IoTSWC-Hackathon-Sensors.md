@@ -7,7 +7,6 @@
     * [Natural gas sensor (MQ5)](#natural-gas-sensor-mq5)
     * [CO sensor (MQ9)](#co-sensor-mq9)
     * [CO2 sensor (MH-Z16)](#co2-sensor-mh-z16)
-    * [Oxygen sensor](#oxygen-sensor)
     * [HCHO sensor](#hcho-sensor)
     * [Dust sensor (PPD42NS)](#dust-sensor-ppd42ns)
     * [Flame Sensor](#flame-sensor)
@@ -19,16 +18,11 @@
     * [Infrared presence sensor (PIR)](#infrared-presence-sensor-pir)
     * [Ultrasonic sensor (HC-SR04)](#ultrasonic-sensor-hc-sr04)
     * [Magnetic Switch](#magnetic-switch)
-    * [Distance Interrupter](#distance-interrupter)
     * [Collision Sensor](#collision-sensor)
-    * [TOF Distance Sensor](#tof-distance-sensor)
     * [3-Axis Compass](#3-axis-compass)
     * [Microphone](#microphone)
     * [3 Axis Accelerometer](#3-axis-accelerometer)
-    * [Round Force Sensor](#round-force-sensor)
-    * [Vibration Sensor](#vibration-sensor)
     * [Piezo Vibration Sensor](#piezo-vibration-sensor)
-    * [Hall-effect sensor](#hall-effect-sensor)
 * [Power](#power)
     * [Electricity sensor (CT)](#electricity-sensor-ct)
 * [Human interface](#human-interface)
@@ -46,10 +40,6 @@
     * [Electromagnet](#electromagnet)
 * [Other](#other)
     * [I2C Hub](#i2c-hub)
-    * [RTC](#rtc)
-    * [1-Wire Thermocouple Amp](#1-wire-thermocouple-amp)
-    * [Infrared Emitter](#infrared-emitter)
-    * [Infrared Receiver](#infrared-receiver)
 
 ## Environment sensors
 
@@ -219,31 +209,15 @@
 |Wiki page|http://wiki.seeedstudio.com/Grove-Magnetic_Switch/|
 |Datasheet|https://raw.githubusercontent.com/SeeedDocument/Grove-Magnetic_Switch/master/res/CT10.pdf|
 
-### Distance Interrupter
+### Collision Sensor
 
-<img src="https://statics3.seeedstudio.com/seeed/file/2018-06/bazaar849657_img_0008a.jpg" width="350">
+<img src="https://raw.githubusercontent.com/SeeedDocument/Grove-Collision_Sensor/master/img/Grove_%E2%80%93_Collision_Sensor_photo.jpg" width="350">
 
 |Type|Resource|
 |---|---|
 |Type|Digital|
-|Wiki page|http://wiki.seeedstudio.com/Grove-IR_Distance_Interrupter_v1.2/|
-|Datasheet|https://github.com/SeeedDocument/Grove-IR_Distance_Interrupter_v1.2/raw/master/res/ITR9909_datasheet.pdf|
-
-### Collision Sensor
-
-|Type|Resource|
-|---|---|
-|Wiki page||
-|Library||
-|Library repository||
-
-### TOF Distance Sensor
-
-|Type|Resource|
-|---|---|
-|Wiki page||
-|Library||
-|Library repository||
+|Wiki page|http://wiki.seeedstudio.com/Grove-Collision_Sensor|
+|Datasheet|https://raw.githubusercontent.com/SeeedDocument/Grove-Collision_Sensor/master/res/DataSheet-MVS0608_02-v2_1.pdf|
 
 ### 3-Axis Compass
 
@@ -269,31 +243,7 @@
 |Library||
 |Library repository||
 
-### Round Force Sensor
-
-|Type|Resource|
-|---|---|
-|Wiki page||
-|Library||
-|Library repository||
-
-### Vibration Sensor
-
-|Type|Resource|
-|---|---|
-|Wiki page||
-|Library||
-|Library repository||
-
 ### Piezo Vibration Sensor
-
-|Type|Resource|
-|---|---|
-|Wiki page||
-|Library||
-|Library repository||
-
-### Hall-effect sensor
 
 |Type|Resource|
 |---|---|
@@ -416,26 +366,3 @@
 |Library||
 |Library repository||
 
-### 1-Wire Thermocouple Amp
-
-|Type|Resource|
-|---|---|
-|Wiki page||
-|Library||
-|Library repository||
-
-### Infrared Emitter
-
-|Type|Resource|
-|---|---|
-|Wiki page||
-|Library||
-|Library repository||
-
-### Infrared Receiver
-
-|Type|Resource|
-|---|---|
-|Wiki page||
-|Library||
-|Library repository||
