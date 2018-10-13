@@ -254,45 +254,54 @@
 
 ### Electricity sensor (CT)
 
+<img src="https://statics3.seeedstudio.com/seeed/file/2018-07/bazaar881471_2.jpg" width="350">
+
 |Type|Resource|
 |---|---|
-|Wiki page||
-|Library||
-|Library repository||
+|Type|Analog|
+|Wiki page|http://wiki.seeedstudio.com/Grove-Electricity_Sensor/|
 
 ## Human interface
 
 ### Push Button
 
+<img src="https://statics3.seeedstudio.com/seeed/file/2018-07/bazaar878321_4.jpg" width="350">
+
 |Type|Resource|
 |---|---|
-|Wiki page||
-|Library||
-|Library repository||
+|Type|Digital|
+|Wiki page|http://wiki.seeedstudio.com/Grove-Button/|
 
 ### NFC
 
+<img src="https://statics3.seeedstudio.com/images/product/grove%20nfc.jpg" width="350" />
+
 |Type|Resource|
 |---|---|
-|Wiki page||
-|Library||
-|Library repository||
+|Type|I2C/Digital(UART)|
+|Wiki page|http://wiki.seeedstudio.com/Grove_NFC/|
+|Library repository|https://github.com/Seeed-Studio/PN532/|
+|Datasheet|https://raw.githubusercontent.com/SeeedDocument/Grove-NFC/master/res/PN532.pdf|
 
 ### Potentiometer
 
+<img src="https://statics3.seeedstudio.com/seeed/file/2018-07/bazaar881159_2.jpg" width="350" />
+
 |Type|Resource|
 |---|---|
-|Wiki page||
-|Library||
-|Library repository||
+|Type|Analog|
+|Wiki page|http://wiki.seeedstudio.com/Grove-Rotary_Angle_Sensor/|
 
 ### Encoder
 
+<img src="https://statics3.seeedstudio.com/seeed/file/2018-08/bazaar896375_1.jpg" width=350" />
+
 |Type|Resource|
 |---|---|
-|Wiki page||
-|Library||
-|Library repository||
+|Type||
+|Wiki page|http://wiki.seeedstudio.com/Grove-Encoder/|
+|Library|"Encoder" version 1.4.1 by Paul Stoffregen|
+|Library repository|https://github.com/PaulStoffregen/Encoder|
 
 ### Slide Potentiometer
 
