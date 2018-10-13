@@ -294,7 +294,7 @@
 
 ### Encoder
 
-<img src="https://statics3.seeedstudio.com/seeed/file/2018-08/bazaar896375_1.jpg" width=350" />
+<img src="https://statics3.seeedstudio.com/seeed/file/2018-08/bazaar896375_1.jpg" width="350" />
 
 |Type|Resource|
 |---|---|
@@ -305,72 +305,81 @@
 
 ### Slide Potentiometer
 
+<img src="https://statics3.seeedstudio.com/images/product/Slide%20Potentiometer.jpg" width="350" />
+
 |Type|Resource|
 |---|---|
-|Wiki page||
-|Library||
-|Library repository||
+|Type|Analog|
+|Wiki page|http://wiki.seeedstudio.com/Grove-Slide_Potentiometer/|
 
 ### OLED Display
 
+<img src="https://statics3.seeedstudio.com/seeed/img/2016-09/6hLLXlBnfODAcWlp2wlaep3j.jpg" width="350" />
+
 |Type|Resource|
 |---|---|
-|Wiki page||
-|Library||
-|Library repository||
+|Type|I2C|
+|Wiki page|http://wiki.seeedstudio.com/Grove-OLED_Display_0.96inch/|
+|Library|"Grove - OLED Display 0.96" version 1.0.0 by SeeedStudio|
+|Library repository|https://github.com/Seeed-Studio/OLED_Display_128X64/|
+|Datasheet|https://github.com/SeeedDocument/Grove_OLED_Display_0.96/raw/master/resource/SSD1308_1.0.pdf|
 
 ### Speech Recognizer
 
+<img src="https://statics3.seeedstudio.com/seeed/img/2016-09/mgPnvDQ0Qn1UbtrHuivjpyrb.jpg" width="350" />
+
 |Type|Resource|
 |---|---|
-|Wiki page||
-|Library||
-|Library repository||
+|Type|Digital(UART)|
+|Wiki page|http://wiki.seeedstudio.com/Grove-Speech_Recognizer/|
 
 ## Actuators 
 
 ### Fan
 
+<img src="https://statics3.seeedstudio.com/seeed/img/2016-06/fPlAU7uF59LnOad5nQPjWXOR.jpg" width="350" />
+
 |Type|Resource|
 |---|---|
-|Wiki page||
-|Library||
-|Library repository||
+|Type|Analog(DAC)|
+|Wiki page|http://wiki.seeedstudio.com/Grove-Mini_Fan/|
 
 ### Latching Relay
 
+<img src="https://statics3.seeedstudio.com/images/product/2Coil%20Latching%20Relay.jpg" width="350" />
+
 |Type|Resource|
 |---|---|
 |Type|Digital|
-|Wiki page||
-|Library||
-|Library repository||
+|Wiki page|http://wiki.seeedstudio.com/Grove-2-Coil_Latching_Relay/|
 
 ### Relay
 
+<img src="https://statics3.seeedstudio.com/seeed/file/2018-07/bazaar881127_3.jpg" width="350" />
+
 |Type|Resource|
 |---|---|
 |Type|Digital|
-|Wiki page||
-|Library||
-|Library repository||
+|Wiki page|http://wiki.seeedstudio.com/Grove-Relay/|
 
 ### Glove Electromagnet
 
+<img src="https://raw.githubusercontent.com/SeeedDocument/Grove-Electromagnet/master/img/Grove_Electromagnet_02.jpg" width="350" />
+
 |Type|Resource|
 |---|---|
-|Wiki page||
-|Library||
-|Library repository||
+|Type|Digital|
+|Wiki page|http://wiki.seeedstudio.com/Grove-Electromagnet/|
+|Datasheet|https://github.com/SeeedDocument/Bazaar_file/raw/master/101020073/ZYE1-P%20electro%20holding%20magnets.pdf|
 
 ## Other
 
 ### I2C Hub
 
+<img src="https://statics3.seeedstudio.com/images/product/12C%20hub.jpg" width="350" />
+
 |Type|Resource|
 |---|---|
 |Type|I2C|
-|Wiki page||
-|Library||
-|Library repository||
+|Wiki page|http://wiki.seeedstudio.com/Grove-I2C_Hub/|
 
