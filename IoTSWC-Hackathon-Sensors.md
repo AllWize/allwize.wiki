@@ -62,6 +62,14 @@
 |Library||
 |Library repository||
 
+### Grove MH-Z16 (CO2)
+
+|Type|Resource|
+|---|---|
+|Wiki page||
+|Library||
+|Library repository||
+
 ### Oxygen sensor
 
 |Type|Resource|
@@ -84,6 +92,22 @@
 |Type|Resource|
 |---|---|
 |Type||
+|Wiki page||
+|Library||
+|Library repository||
+
+### Grove Flame Sensor
+
+|Type|Resource|
+|---|---|
+|Wiki page||
+|Library||
+|Library repository||
+
+### Grove Infrared Temperature Sensor
+
+|Type|Resource|
+|---|---|
 |Wiki page||
 |Library||
 |Library repository||
@@ -132,7 +156,31 @@
 |Library||
 |Library repository||
 
-### Push Button
+### Grove Distance Interrupter
+
+|Type|Resource|
+|---|---|
+|Wiki page||
+|Library||
+|Library repository||
+
+### Grove Collision Sensor
+
+|Type|Resource|
+|---|---|
+|Wiki page||
+|Library||
+|Library repository||
+
+### Grove TOF Distance Sensor
+
+|Type|Resource|
+|---|---|
+|Wiki page||
+|Library||
+|Library repository||
+
+### Grove 3-Axis Compass
 
 |Type|Resource|
 |---|---|
@@ -149,6 +197,22 @@
 |Library repository||
 
 ### 3 Axis Accelerometer
+
+|Type|Resource|
+|---|---|
+|Wiki page||
+|Library||
+|Library repository||
+
+### Grove Round Force Sensor
+
+|Type|Resource|
+|---|---|
+|Wiki page||
+|Library||
+|Library repository||
+
+### Grove Vibration Sensor
 
 |Type|Resource|
 |---|---|
@@ -200,6 +264,74 @@
 |Library||
 |Library repository||
 
+## Power
+
+### Electricity sensor (CT)
+
+|Type|Resource|
+|---|---|
+|Wiki page||
+|Library||
+|Library repository||
+
+## Human interface
+
+### Push Button
+
+|Type|Resource|
+|---|---|
+|Wiki page||
+|Library||
+|Library repository||
+
+### Grove NFC
+
+|Type|Resource|
+|---|---|
+|Wiki page||
+|Library||
+|Library repository||
+
+### Grove Potentiometer
+
+|Type|Resource|
+|---|---|
+|Wiki page||
+|Library||
+|Library repository||
+
+### Grove Encoder
+
+|Type|Resource|
+|---|---|
+|Wiki page||
+|Library||
+|Library repository||
+
+### Grove Slide Potentiometer
+
+|Type|Resource|
+|---|---|
+|Wiki page||
+|Library||
+|Library repository||
+
+### Grove OLED Display
+
+|Type|Resource|
+|---|---|
+|Wiki page||
+|Library||
+|Library repository||
+
+### Grove Speech Recognizer
+
+|Type|Resource|
+|---|---|
+|Wiki page||
+|Library||
+|Library repository||
+
 ## Other
 
 ### Grove I2C Hub
@@ -220,6 +352,14 @@
 |Library||
 |Library repository||
 
+### Grove 1-Wire Thermocouple Amp
+
+|Type|Resource|
+|---|---|
+|Wiki page||
+|Library||
+|Library repository||
+
 ### Grove Infrared Emitter
 
 |Type|Resource|
@@ -236,151 +376,10 @@
 |Library||
 |Library repository||
 
-
-
-
-
-
-### Electricity sensor (CT)
+### Glove Electromagnet
 
 |Type|Resource|
 |---|---|
 |Wiki page||
 |Library||
 |Library repository||
-
-## Grove Speech Recognizer
-
-|Type|Resource|
-|---|---|
-|Wiki page||
-|Library||
-|Library repository||
-
-## Grove MH-Z16 (CO2)
-
-|Type|Resource|
-|---|---|
-|Wiki page||
-|Library||
-|Library repository||
-
-## Grove Flame Sensor
-
-|Type|Resource|
-|---|---|
-|Wiki page||
-|Library||
-|Library repository||
-
-## Grove Distance Interrupter
-
-|Type|Resource|
-|---|---|
-|Wiki page||
-|Library||
-|Library repository||
-
-## Grove Collision Sensor
-
-|Type|Resource|
-|---|---|
-|Wiki page||
-|Library||
-|Library repository||
-
-## Grove Infrared Temperature Sensor
-
-|Type|Resource|
-|---|---|
-|Wiki page||
-|Library||
-|Library repository||
-
-## Grove TOF Distance Sensor
-
-|Type|Resource|
-|---|---|
-|Wiki page||
-|Library||
-|Library repository||
-
-## Grove 3-Axis Compass
-
-|Type|Resource|
-|---|---|
-|Wiki page||
-|Library||
-|Library repository||
-
-## Grove Round Force Sensor
-
-|Type|Resource|
-|---|---|
-|Wiki page||
-|Library||
-|Library repository||
-
-## Grove Vibration Sensor
-
-|Type|Resource|
-|---|---|
-|Wiki page||
-|Library||
-|Library repository||
-
-## Grove 1-Wire Thermocouple Amp
-
-|Type|Resource|
-|---|---|
-|Wiki page||
-|Library||
-|Library repository||
-
-## Grove NFC
-
-|Type|Resource|
-|---|---|
-|Wiki page||
-|Library||
-|Library repository||
-
-## Glove Electromagnet
-
-|Type|Resource|
-|---|---|
-|Wiki page||
-|Library||
-|Library repository||
-
-## Grove Potentiometer
-
-|Type|Resource|
-|---|---|
-|Wiki page||
-|Library||
-|Library repository||
-
-## Grove Encoder
-
-|Type|Resource|
-|---|---|
-|Wiki page||
-|Library||
-|Library repository||
-
-## Grove Slide Potentiometer
-
-|Type|Resource|
-|---|---|
-|Wiki page||
-|Library||
-|Library repository||
-
-## Grove OLED Display
-|Type|Resource|
-|---|---|
-|Wiki page||
-|Library||
-|Library repository||
-
