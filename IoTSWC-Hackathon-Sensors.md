@@ -55,7 +55,7 @@
 
 ### Temperature, humity and pressure (BME280)
 
-![BME280](https://statics3.seeedstudio.com/seeed/img/2016-06/R425Ianm2Rr93qmJQFUEwGx7.jpg)
+<img src="https://statics3.seeedstudio.com/seeed/img/2016-06/R425Ianm2Rr93qmJQFUEwGx7.jpg" width="350">
 
 |Type|Resource|
 |---|---|
@@ -67,7 +67,7 @@
 
 ### CO and NO2 gas sensor (MiCS-6814)
 
-![MiCS-6814](https://camo.githubusercontent.com/d93939ed1b3c99fad8b89c5dc7be04945e8a5701/68747470733a2f2f73746174696373332e736565656473747564696f2e636f6d2f696d616765732f70726f647563742f313031303230303838253230312e6a7067)
+<img src="https://camo.githubusercontent.com/d93939ed1b3c99fad8b89c5dc7be04945e8a5701/68747470733a2f2f73746174696373332e736565656473747564696f2e636f6d2f696d616765732f70726f647563742f313031303230303838253230312e6a7067" width="350">
 
 |Type|Resource|
 |---|---|
@@ -79,7 +79,7 @@
 
 ### Methane, Butane, Hydrogen... sensor (MQ2)
 
-![MQ2](https://raw.githubusercontent.com/SeeedDocument/Grove-Gas_Sensor-MQ2/master/img/Twig-Gas_Sensor.bmp)
+<img src="https://raw.githubusercontent.com/SeeedDocument/Grove-Gas_Sensor-MQ2/master/img/Twig-Gas_Sensor.bmp" width="350">
 
 |Type|Resource|
 |---|---|
@@ -89,7 +89,7 @@
 
 ### Natural gas sensor (MQ5)
 
-![MQ5](https://raw.githubusercontent.com/SeeedDocument/Grove-Gas_Sensor-MQ5/master/img/Twig-Gas_Sensor.bmp)
+<img src="https://raw.githubusercontent.com/SeeedDocument/Grove-Gas_Sensor-MQ5/master/img/Twig-Gas_Sensor.bmp" width="350">
 
 |Type|Resource|
 |---|---|
@@ -99,7 +99,7 @@
 
 ### CO sensor (MQ9)
 
-![MQ9](https://raw.githubusercontent.com/SeeedDocument/Grove-Gas_Sensor-MQ9/master/img/Grove_MQ3_Gas_Sensor.jpg)
+<img src="https://raw.githubusercontent.com/SeeedDocument/Grove-Gas_Sensor-MQ9/master/img/Grove_MQ3_Gas_Sensor.jpg" width="350">
 
 |Type|Resource|
 |---|---|
@@ -109,7 +109,7 @@
 
 ### CO2 sensor (MH-Z16)
 
-![MH-Z16](https://sandboxelectronics.com/wp-content/uploads/2015/09/SEN-000030_non-scale_3-399x399.jpg)
+<img src="https://sandboxelectronics.com/wp-content/uploads/2015/09/SEN-000030_non-scale_3-399x399.jpg" width="350">
 
 |Type|Resource|
 |---|---|
@@ -119,7 +119,7 @@
 
 ### HCHO sensor
 
-![HCHO](https://statics3.seeedstudio.com/images/product/grove%20HCHO.jpg)
+<img src="https://statics3.seeedstudio.com/images/product/grove%20HCHO.jpg" width="350">
 
 |Type|Resource|
 |---|---|
@@ -129,7 +129,7 @@
 
 ### Dust sensor (PPD42NS)
 
-![PPD42NS](https://github.com/SeeedDocument/Grove_Dust_Sensor/raw/master/img/Dust1.JPG)
+<img src="https://github.com/SeeedDocument/Grove_Dust_Sensor/raw/master/img/Dust1.JPG" width="350">
 
 |Type|Resource|
 |---|---|
@@ -139,7 +139,7 @@
 
 ### Flame Sensor
 
-![Flash sensor](https://statics3.seeedstudio.com/images/product/Flame%20Sensor.jpg)
+<img src="https://statics3.seeedstudio.com/images/product/Flame%20Sensor.jpg" width="350">
 
 |Type|Resource|
 |---|---|
@@ -148,7 +148,7 @@
 
 ### Infrared Temperature Sensor
 
-![Infrared temperature sensor](https://github.com/SeeedDocument/Grove-Infrared_Temperature_Sensor/raw/master/img/main.jpg)
+<img src="https://github.com/SeeedDocument/Grove-Infrared_Temperature_Sensor/raw/master/img/main.jpg" width="350">
 
 |Type|Resource|
 |---|---|
@@ -158,7 +158,7 @@
 
 ### Water sensor
 
-![Water sensor](https://raw.githubusercontent.com/SeeedDocument/Grove-Water_Sensor/master/img/Grove-Water_Sensor_1.png)
+<img src="https://raw.githubusercontent.com/SeeedDocument/Grove-Water_Sensor/master/img/Grove-Water_Sensor_1.png" width="350">
 
 |Type|Resource|
 |---|---|
@@ -167,7 +167,7 @@
 
 ### Moisture Sensor
 
-![Moisture sensor](https://statics3.seeedstudio.com/seeed/file/2018-07/bazaar881132_3.jpg)
+<img src="https://statics3.seeedstudio.com/seeed/file/2018-07/bazaar881132_3.jpg" width="350">
 
 |Type|Resource|
 |---|---|
@@ -178,7 +178,7 @@
 
 ### GPS (L80-39)
 
-![GPS](https://wiki.52pi.com/images/4/4f/Gps4.jpg) 
+<img src="https://wiki.52pi.com/images/4/4f/Gps4.jpg" width="350"> 
 
 |Type|Resource|
 |---|---|
@@ -190,7 +190,7 @@
 
 ### Infrared presence sensor (PIR)
 
-![PIR](https://statics3.seeedstudio.com/seeed/file/2018-07/bazaar881121_3.jpg)
+<img src="https://statics3.seeedstudio.com/seeed/file/2018-07/bazaar881121_3.jpg" width="350">
 
 |Type|Resource|
 |---|---|
@@ -200,7 +200,7 @@
 
 ### Ultrasonic sensor (HC-SR04)
 
-![Ultrasonic](https://statics3.seeedstudio.com/seeed/file/2018-07/bazaar881115_4.jpg)
+<img src="https://statics3.seeedstudio.com/seeed/file/2018-07/bazaar881115_4.jpg" width="350">
 
 |Type|Resource|
 |---|---|
@@ -211,7 +211,7 @@
 
 ### Magnetic Switch
 
-![Magnetic switch](https://statics3.seeedstudio.com/seeed/file/2018-01/bazaar676592_img_5740aa.jpg)
+<img src="https://statics3.seeedstudio.com/seeed/file/2018-01/bazaar676592_img_5740aa.jpg" width="350">
 
 |Type|Resource|
 |---|---|
@@ -221,7 +221,7 @@
 
 ### Distance Interrupter
 
-![Distance Interrupter](https://statics3.seeedstudio.com/seeed/file/2018-06/bazaar849657_img_0008a.jpg)
+<img src="https://statics3.seeedstudio.com/seeed/file/2018-06/bazaar849657_img_0008a.jpg" width="350">
 
 |Type|Resource|
 |---|---|
