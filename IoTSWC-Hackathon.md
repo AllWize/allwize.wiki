@@ -41,17 +41,6 @@ We have a WiFi network with **NO INTERNET ACCESS** to connect our gateways and t
 * SSID: AllWize
 * PASS: IoTSWC18
 
-## Local Cloud
-
-The local cloud is a Raspberry Pi running 4 pieces of Open Source Software: **Mosquitto** (an MQTT broker), **Node-RED** (a visual flow manager), **InfluxDB** (a time-series database) and **Grafana** (a visualization tool).
-
-You will have access to your team dashboard in Grafana to add widgets with the data from your sensors. You will first have to connect to the local WiFi (credentials above) and then point your browser to:
-
-http://192.168.2.2:3000
-
-* User: team# (where ‘#’ is your team number)
-* Password: AllWize
-
 ## Using your own gateway
 
 You can use one of the available Wemos D1 boards with an AllWize K1 shield to build your own single-channel gateway, receive messages from your node and then send them to our local cloud using MQTT.
@@ -64,4 +53,17 @@ You will need to check and configure several things:
 * Topic format must be `team/<team_number>/<measurement>`, for instance: `team/4/temperature`. 
 * Payload must be a number
 * Data will be stored on the `hackathon` database in InfluxDB under the measurement you specified and tagged with your team number
+
+## Local Cloud
+
+The local cloud is a Raspberry Pi running 4 pieces of Open Source Software: **Mosquitto** (an MQTT broker), **Node-RED** (a visual flow manager), **InfluxDB** (a time-series database) and **Grafana** (a visualization tool).
+
+You will have edit access to your team dashboard in Grafana to add widgets with the data from your sensors. You will first have to connect to the local WiFi (credentials above) and then point your browser to:
+
+http://192.168.2.2:3000
+
+* User: team# (where ‘#’ is your team number)
+* Password: AllWize
+
+![Grafana dashboard](images/grafana_dashboard.png)
 
