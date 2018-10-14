@@ -33,6 +33,19 @@ Defines the communication channel. The available channels depend on the WMBUS mo
 allwize->setChannel(CHANNEL_04);
 ``` 
 
+Available RF channels for RC1701HP-OSP as per datasheet:
+
+* 1: 169.406250 MHz (Channel 1a)
+* 2: 169.418750 Mhz (Channel 1b)
+* 3: 169.431250 MHz (Channel 2a) default on after a factory reset.
+* 4: 169.443750 MHz (Channel 2b)
+* 5: 169.456250 MHz (Channel 3a)
+* 6: 169.468750 MHz (Channel 3b)
+* 7: 169.412500 MHz (Channel 1)
+* 8: 169.437500 MHz (Channel 2)
+* 9: 169.462500 MHz (Channel 3)
+* 10: 169.437500 MHz (Channel 0)
+
 ### AllWize::setNetworkRole(uint8_t role)
 
 Sets the role for the current node. It can be one of `NETWORK_ROLE_SLAVE`, `NETWORK_ROLE_MASTER` or `NETWORK_ROLE_REPEATER`. It is recommended to use one of the role methods `AllWize::slave()`, `AllWize::master()` or `AllWize::repeater()`.
@@ -56,14 +69,6 @@ The `persist` flag indicates whether the setting should be stored in non-volatil
 
 ```
 allwize->setPower(POWER_20dBm);
-``` 
-
-### AllWize::setDataRate(uint8_t dr)
-
-Sets the message datarate to use. Can be one of `DATARATE_2400bps`, `DATARATE_4800bps`, `DATARATE_19200bps` or `DATARATE_6400bps`.
-
-```
-allwize->setDataRate(DATARATE_2400bps);
 ``` 
 
 ### AllWize::setControlField(uint8_t value, bool persist)
