@@ -27,6 +27,12 @@ This is a partial list of settings. Check the library documentation for further 
 
 ### AllWize::setChannel(uint8_t channel, bool persist)
 
+Defines the communication channel. The available channels depend on the WMBUS mode. The `persistent` flag indicates whether the setting should be stored in non-volatile memory or not (default is `false`).
+
+```
+allwize->setChannel(CHANNEL_04, true);
+``` 
+
 ### AllWize::setNetworkRole(uint8_t role)
 
 ### AllWize::setSleepMode(uint8_t mode)
