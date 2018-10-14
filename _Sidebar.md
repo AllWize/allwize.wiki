@@ -5,11 +5,11 @@
 * Using [PlatformIO](PlatformIO)
     * Install [PlatformIO Core](PlatformIO-Core)
     * [IDE integrations](PlatformIO-IDE)
+    * [Install the AllWize library](PlatformIO-Install-AllWize-library]
     * [Building a sketch](PlatformIO---Building-a-sketch)
-* Using Arduino IDE
-    * Board dependencies
-    * Library dependencies
-    * Building a sketch
+* Using [Arduino IDE](Arduino-IDE]
+    * [Install the AllWize library](Arduino-IDE-Install-AllWize-library]
+    * [Building a sketch](Arduino-IDE-Building-a-sketch)
 
 ### General
 * [Initialization](Initialization)
