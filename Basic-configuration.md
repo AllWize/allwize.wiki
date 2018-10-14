@@ -60,6 +60,12 @@ allwize->setPower(POWER_20dBm);
 
 ### AllWize::setDataRate(uint8_t dr)
 
+Sets the message datarate to use. Can be one of `DATARATE_2400bps`, `DATARATE_4800bps`, `DATARATE_19200bps` or `DATARATE_6400bps`.
+
+```
+allwize->setDataRate(DATARATE_2400bps);
+``` 
+
 ### AllWize::setControlField(uint8_t value, bool persist)
 
 The `persist` flag indicates whether the setting should be stored in non-volatile memory or not (default is `false`).
