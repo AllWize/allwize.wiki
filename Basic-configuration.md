@@ -1,6 +1,6 @@
 The RadioCrafts radio module has a non-volatile memory that can be used to store radio settings that will persist across reboots. That is why the AllWize library initialization code does not change any of the radio module pre-existing settings. 
 
-If you want to set the radio module into a defined state you will have to set it manually either by calling specific methods that modify these settings or by calling a role method (slave, master, repeater).
+If you want to set the radio module into a defined state you will have to set it manually either by calling specific methods that modify these settings or by calling a role method (slave or master).
 
 ## Predefined roles
 
@@ -23,5 +23,16 @@ If you want to set the radio module into a defined state you will have to set it
 
 ## Specific settings
 
-### Allwize::setChannel(uint8_t channel, bool persist)
+This is a partial list of settings. Check the library documentation for further methods and information.
 
+### AllWize::setChannel(uint8_t channel, bool persist)
+
+### AllWize::setNetworkRole(uint8_t role)
+
+### AllWize::setSleepMode(uint8_t mode)
+
+### AllWize::setPower(uint8_t power, bool persist)
+
+### AllWize::setDataRate(uint8_t dr)
+
+### AllWize::setControlField(uint8_t value, bool persist)
