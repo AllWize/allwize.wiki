@@ -10,11 +10,15 @@ You can install the AllWize library from the Arduino IDE Library Manager (Sketch
 
 ![AllWize examples](images/arduino_examples.png)
 
+## Sensors
+
+Here you can find the list of [available sensors for the Hackathon](IoTSWC-Hackathon-Sensors). 
+
 ## Build & Flash your code
 
 ![Build & flash](images/arduino_build_flash.png)
 
-## Configure the wize channel and id number
+## Configure the Wize channel and id number
 
 We will need to tell apart messages from each of the teams. We can use two network settings to do this: the channel to target a specific gateway and the CI number to identify our messages.
 
