@@ -30,12 +30,24 @@ This is a partial list of settings. Check the library documentation for further 
 Defines the communication channel. The available channels depend on the WMBUS mode. The `persist` flag indicates whether the setting should be stored in non-volatile memory or not (default is `false`).
 
 ```
-allwize->setChannel(CHANNEL_04, true);
+allwize->setChannel(CHANNEL_04);
 ``` 
 
 ### AllWize::setNetworkRole(uint8_t role)
 
+Sets the role for the current node. It can be one of `NETWORK_ROLE_SLAVE`, `NETWORK_ROLE_MASTER` or `NETWORK_ROLE_REPEATER`. It is recommended to use one of the role methods `AllWize::slave()`, `AllWize::master()` or `AllWize::repeater()`.
+
+```
+allwize->setNetworkRole(NETWORK_ROLE_SLAVE);
+``` 
+
 ### AllWize::setSleepMode(uint8_t mode)
+
+Defines the automatic sleep mode to use. Can be one of `SLEEP_MODE_DISABLE`, `SLEEP_MODE_AFTER_TX`, `SLEEP_MODE_AFTER_TX_RX`, `SLEEP_MODE_AFTER_TX_TIMEOUT` or `SLEEP_MODE_AFTER_TX_RX_TIMEOUT`.
+
+```
+allwize->setSleepMode(SLEEP_MODE_DISABLE);
+``` 
 
 ### AllWize::setPower(uint8_t power, bool persist)
 
@@ -53,5 +65,5 @@ allwize->setPower(POWER_20dBm);
 The `persist` flag indicates whether the setting should be stored in non-volatile memory or not (default is `false`).
 
 ```
-allwize->setControlField(0x46, true);
+allwize->setControlField(0x46);
 ``` 
