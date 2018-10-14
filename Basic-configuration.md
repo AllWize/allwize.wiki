@@ -58,8 +58,12 @@ allwize->setNetworkRole(NETWORK_ROLE_SLAVE);
 
 Defines the automatic sleep mode to use. Can be one of `SLEEP_MODE_DISABLE`, `SLEEP_MODE_AFTER_TX`, `SLEEP_MODE_AFTER_TX_RX`, `SLEEP_MODE_AFTER_TX_TIMEOUT` or `SLEEP_MODE_AFTER_TX_RX_TIMEOUT`.
 
+When enabled sets the module to enter sleep mode after transmission (or reception). Set the delay with `AllWize::setTimeout(uint8_t)`. If enabled with sleep timeout, the module goes directly to Sleep after a Reset, and to Sleep after TIMEOUT when wake up.
+
 ```
-allwize->setSleepMode(SLEEP_MODE_DISABLE);
+// Enter sleep mode 2 seconds after transmission
+allwize->setSleepMode(SLEEP_MODE_AFTER_TX);
+allwize->setTimeout(2);
 ``` 
 
 ### AllWize::setPower(uint8_t power, bool persist)
