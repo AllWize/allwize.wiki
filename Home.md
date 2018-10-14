@@ -16,10 +16,6 @@ Compatible platforms:
 * AVR (Arduino Uno, Arduino Leonardo)
 * ESP8266
 
-## Features
-
-## Usage
-
 ## License
 
 Copyright (C) 2018 by AllWize (http://allwize.io)
