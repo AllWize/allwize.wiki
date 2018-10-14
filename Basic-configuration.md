@@ -27,17 +27,17 @@ This is a partial list of settings. Check the library documentation for further 
 
 ### AllWize::setChannel(uint8_t channel, bool persist)
 
-Defines the communication channel. The available channels depend on the WMBUS mode. The `persist` flag indicates whether the setting should be stored in non-volatile memory or not (default is `false`).
+Defines the communication channel. The available channels depend on the WMBUS mode. The `persist` flag indicates whether the setting should be stored in non-volatile memory or not (default is `false`). The default one after a factory reset is channel 3.
 
 ```
 allwize->setChannel(CHANNEL_04);
 ``` 
 
-Available RF channels for RC1701HP-OSP as per datasheet:
+Available RF channels for **RC1701HP-OSP** as per datasheet:
 
 * 1: 169.406250 MHz (Channel 1a)
 * 2: 169.418750 Mhz (Channel 1b)
-* 3: 169.431250 MHz (Channel 2a) default on after a factory reset.
+* 3: 169.431250 MHz (Channel 2a)
 * 4: 169.443750 MHz (Channel 2b)
 * 5: 169.456250 MHz (Channel 3a)
 * 6: 169.468750 MHz (Channel 3b)
@@ -65,11 +65,21 @@ allwize->setSleepMode(SLEEP_MODE_DISABLE);
 ### AllWize::setPower(uint8_t power, bool persist)
 
 Sets the transmit power. It can be one of `POWER_14dBm`, `POWER_17dBm`, `POWER_20dBm`, `POWER_24dBm` or `POWER_27dBm`. Increasing the transmit power helps to reach further or deeper, but also spends much more energy.
-The `persist` flag indicates whether the setting should be stored in non-volatile memory or not (default is `false`).
+The `persist` flag indicates whether the setting should be stored in non-volatile memory or not (default is `false`). The default setting after a factory reset is +27dBm for the RC1701HP-OSP module.
 
 ```
 allwize->setPower(POWER_20dBm);
 ``` 
+
+According to the RC1701HP-OSP datasheet, these are the TX power peaks depending on the power setting with a 50Ohm load:
+
+|Power value|Power setting|dBm|mA|
+|---|---|---|---|
+|5|POWER_27dBm|+27 dBm|402.7|
+|4|POWER_24dBm|+24 dBm|268.8|
+|3|POWER_20dBm|+20 dBm|181.2|
+|2|POWER_17dBm|+17 dBm|140.2|
+|1|POWER_14dBm|+14 dBm|107.7|
 
 ### AllWize::setControlField(uint8_t value, bool persist)
 
