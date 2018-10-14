@@ -27,7 +27,7 @@ This is a partial list of settings. Check the library documentation for further 
 
 ### AllWize::setChannel(uint8_t channel, bool persist)
 
-Defines the communication channel. The available channels depend on the WMBUS mode. The `persistent` flag indicates whether the setting should be stored in non-volatile memory or not (default is `false`).
+Defines the communication channel. The available channels depend on the WMBUS mode. The `persist` flag indicates whether the setting should be stored in non-volatile memory or not (default is `false`).
 
 ```
 allwize->setChannel(CHANNEL_04, true);
@@ -39,6 +39,19 @@ allwize->setChannel(CHANNEL_04, true);
 
 ### AllWize::setPower(uint8_t power, bool persist)
 
+Sets the transmit power. It can be one of `POWER_14dBm`, `POWER_17dBm`, `POWER_20dBm`, `POWER_24dBm` or `POWER_27dBm`. Increasing the transmit power helps to reach further or deeper, but also spends much more energy.
+The `persist` flag indicates whether the setting should be stored in non-volatile memory or not (default is `false`).
+
+```
+allwize->setPower(POWER_20dBm);
+``` 
+
 ### AllWize::setDataRate(uint8_t dr)
 
 ### AllWize::setControlField(uint8_t value, bool persist)
+
+The `persist` flag indicates whether the setting should be stored in non-volatile memory or not (default is `false`).
+
+```
+allwize->setControlField(0x46, true);
+``` 
