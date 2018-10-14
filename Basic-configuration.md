@@ -2,6 +2,40 @@ The RadioCrafts radio module has a non-volatile memory that can be used to store
 
 If you want to set the radio module into a defined state you will have to set it manually either by calling specific methods that modify these settings or by calling a role method (slave or master).
 
+## Initialization example
+
+A simple initialization code would be:
+
+```
+#include "AllWize.h"
+AllWize * allwize;
+
+#define RESET_PIN 7
+
+setup() {
+
+    // Create and init AllWize object in the main HardwareSerial
+    allwize = new AllWize(&Serial, RESET_PIN);
+    allwize->begin();
+    if (!allwize->waitForReady()) {
+        DEBUG_SERIAL.println("Error connecting to the module, check your wiring!");
+        while (true);
+    }
+
+    allwize->slave();
+    allwize->setChannel(CHANNEL_04, true);
+    allwize->setPower(POWER_20dBm);
+    allwize->setControlInformation(0x09);
+
+}
+
+loop() {
+}
+
+```
+
+You can check the examples in the library to know how to instantiate the library for different platforms.
+
 ## Predefined roles
 
 ### AllWize::slave()
