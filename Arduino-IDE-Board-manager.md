@@ -23,3 +23,9 @@ Starting with 1.6.4, Arduino allows installation of third-party platform package
 * Open Boards Manager from `Tools > Board: ... > Boards Manager` menu and install `esp8266` platform
 
 ## ESP32-based boards
+
+Same as with the ESP8266 support, you can install support for ESP32 boards this way:
+
+* Start Arduino and open Preferences window.
+* Enter `https://dl.espressif.com/dl/package_esp32_index.json` into Additional Board Manager URLs field. You can add multiple URLs, separating them with commas.
+* Open Boards Manager from `Tools > Board: ... > Boards Manager` menu and install esp32 platform
