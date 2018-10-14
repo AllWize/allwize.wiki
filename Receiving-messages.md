@@ -28,12 +28,12 @@ if (allwize.available()) {
 
 The `allwize_message_t` structure stores different characteristics of the message. Not all of them might be present as it will depend on the format, encryption,... But these are the possible fields:
 
-* uint8_t c : Control field, a description of the packet type
-* uint8_t ci: Control Information field
-* char man[4]: 3 char manufacturer code
-* uint8_t type: Type of device reported by the sender
-* uint8_t version: Version of the device reported by the sender
-* uint8_t address[4]: Address of the sender
-* uint8_t len: Length of the payload
-* uint8_t data[RX_BUFFER_SIZE]: Binary payload
-* uint8_t rssi: RSSI of the message
+* `uint8_t c`: Control field, a description of the packet type
+* `uint8_t ci`: Control Information field
+* `char man[4]`: 3 char manufacturer code
+* `uint8_t type`: Type of device reported by the sender
+* `uint8_t version`: Version of the device reported by the sender
+* `uint8_t address[4]`: Address of the sender
+* `uint8_t len`: Length of the payload
+* `uint8_t data[RX_BUFFER_SIZE]`: Binary payload
+* `uint8_t rssi`: RSSI of the message
