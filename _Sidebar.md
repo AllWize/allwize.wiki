@@ -21,3 +21,8 @@
 * [Single-channel gateway](Single-channel-gateway)
 * Encryption
 * Low power
+
+### IoTSWC18
+
+* [IoTSWC Hackathon](IoTSWC-Hackathon)
+* [IoTSWC Hackathon Sensors](IoTSWC-Hackathon-Sensors)
