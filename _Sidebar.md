@@ -8,6 +8,7 @@
     * [Install the AllWize library](PlatformIO-Install-AllWize-library)
     * [Building a sketch](PlatformIO---Building-a-sketch)
 * Using [Arduino IDE](Arduino-IDE)
+    * [Board manager](Arduino-IDE-Board-manager)
     * [Install the AllWize library](Arduino-IDE-Install-AllWize-library)
     * [Building a sketch](Arduino-IDE-Building-a-sketch)
 
