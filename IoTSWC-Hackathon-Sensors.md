@@ -102,8 +102,7 @@
 
 |Type|Resource|
 |---|---|
-|Type|I2C/Digital(UART)|
-|Library repository|https://github.com/SandboxElectronics/NDIR|
+|Type|Digital(PWM)|
 |Datasheet|https://sandboxelectronics.com/wp-content/uploads/2018/08/Z16DS.pdf|
 
 ### HCHO sensor
