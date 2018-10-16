@@ -1,5 +1,11 @@
 # IoTSWC18 Hackathon
 
+## AllWize K1
+
+We will be using the AllWize K1 shield for the hackathon. It can be stacked (carefully) on top of an Arduino Leonardo. We also have some Wemos D1 (a WiFi-capable board with the same form factor) for those willing to test the gateway side of the solution.
+
+Read the [AllWize K1 page](https://github.com/AllWize/AllWizeK1-hardware/wiki/Allwize-K1-Shield---RevPB) before using the board.
+
 ## AllWize Library
 
 You can install the AllWize library from the Arduino IDE Library Manager (Sketch/Include library/Manage Libraries) searching for “AllWize” in the search box.

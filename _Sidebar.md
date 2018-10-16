@@ -15,11 +15,14 @@
 ### General
 * [Initialization](Initialization)
 * [Basic configuration](Basic-configuration)
+* [Sending messages](Sending-messages)
 * [Receiving messages](Receiving-messages)
-* Sending messages
-* Resetting the radio module
+* [Resetting the radio module](Resetting-the-radio-module)
+* [Single-channel gateway](Single-channel-gateway)
 * Encryption
-* Monochannel gateway
 * Low power
 
-### API documentation
+### IoTSWC18
+
+* [IoTSWC Hackathon](IoTSWC-Hackathon)
+* [IoTSWC Hackathon Sensors](IoTSWC-Hackathon-Sensors)
