@@ -22,7 +22,7 @@
 * Encryption
 * Low power
 
-### IoTSWC18
+### Hackathon documentation
 
-* [IoTSWC Hackathon](IoTSWC-Hackathon)
-* [IoTSWC Hackathon Sensors](IoTSWC-Hackathon-Sensors)
+* [Getting started](Hackathon-Getting-Started)
+* [Available sensors](Hackathon-Sensors)

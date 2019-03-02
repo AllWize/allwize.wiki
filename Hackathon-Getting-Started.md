@@ -1,4 +1,4 @@
-# IoTSWC18 Hackathon
+# Hackathon - Getting Started
 
 ## AllWize K1
 
@@ -20,7 +20,7 @@ You can install the AllWize library from the Arduino IDE Library Manager (Sketch
 
 ## Sensors
 
-Here you can find the list of [available sensors for the Hackathon](IoTSWC-Hackathon-Sensors). 
+Here you can find the list of [available sensors for the Hackathon](Hackathon-Sensors). 
 
 ## Build & Flash your code
 
@@ -41,17 +41,16 @@ allwize->slave();
 allwize->setChannel(WIZE_CHANNEL);
 allwize->setPower(WIZE_POWER);
 allwize->setDataRate(WIZE_DATARATE);
-allwize->setControlInformation(WIZE_NODE_ID);
 ```
 
-The `WIZE_CHANNEL` and `WIZE_NODE_ID` should be the number of our team. Unless you are not using your own gateway but the common gateway. In this case, the `WIZE_CHANNEL` will be number 11 because that is the channel the common gateway will be listening on.
+The `WIZE_CHANNEL` should be the number of our team. Unless you are not using your own gateway but the common gateway. In this case, the `WIZE_CHANNEL` will be number 11 because that is the channel the common gateway will be listening on.
 
 ## WiFi
 
 We have a WiFi network with **NO INTERNET ACCESS** to connect our gateways and the mini-cloud where we will be storing and graphing the data. The credentials to access this network are:
 
 * SSID: AllWize
-* PASS: IoTSWC18
+* PASS: IoTEnabler
 
 ## Using your own gateway
 
