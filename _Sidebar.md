@@ -1,4 +1,4 @@
-[Home](Home)  
+# [Home](Home)  
 [Change log](https://github.com/Allwize/allwize/blob/master/CHANGELOG.md)
 
 ### Development environment
@@ -26,3 +26,6 @@
 
 * [Getting started](Hackathon-Getting-Started)
 * [Available sensors](Hackathon-Sensors)
+
+### Kickstarter campaign
+* [Backers Welcome](Backers Welcome)
