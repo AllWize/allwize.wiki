@@ -28,4 +28,4 @@
 * [Available sensors](Hackathon-Sensors)
 
 ### Kickstarter campaign
-* [Backers Welcome]
+* [Backers Welcome](Backers-Welcome)
