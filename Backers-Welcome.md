@@ -7,3 +7,7 @@ The entire AllWize team would like to give you our warmest welcome. You are a sp
 
 Hope you enjoy one of our best innovations and good luck with all your endeavors!
 
+Below the links with the information you need to START! 
+
+
+
